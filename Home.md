@@ -19,3 +19,43 @@ try {
     throw new RuntimeException(e);
 }
 ```
+
+### Post Regular SMS
+
+#### Example
+
+```java
+final ZenzivaClient client = new ZenzivaClient.Builder()
+        .setAccount(new ApiAccount(USER_KEY, API_KEY))
+        .build();
+
+try {
+    final RegularSmsResponse response = client.executePostRegularSms(TO, MESSAGE);
+    System.out.println("Message ID : " + response.getMessageId());
+    System.out.println("To : " + response.getTo());
+    System.out.println("Status : " + response.getStatus());
+    System.out.println("Text : " + response.getText());
+} catch (RequestException | ResponseException e) {
+    throw new RuntimeException(e);
+}
+```
+
+### Post Regular Whatsapp
+
+#### Example
+
+```java
+final ZenzivaClient client = new ZenzivaClient.Builder()
+        .setAccount(new ApiAccount(USER_KEY, API_KEY))
+        .build();
+
+try {
+    final RegularWhatsappResponse response = client.executePostRegularWhatsapp(TO, MESSAGE);
+    System.out.println("Message ID : " + response.getMessageId());
+    System.out.println("To : " + response.getTo());
+    System.out.println("Status : " + response.getStatus());
+    System.out.println("Text : " + response.getText());
+} catch (RequestException | ResponseException e) {
+    throw new RuntimeException(e);
+}
+```
