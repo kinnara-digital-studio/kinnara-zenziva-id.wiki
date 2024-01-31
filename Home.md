@@ -1,6 +1,8 @@
 # Welcome to the kinnara-zenziva-net wiki!
 
 ## Descriptions
+API Connection helper for https://zenziva.id.
+
 Java code helper to send SMS and Whatsapp messages using [Zenziva](https://zenziva.id).
 
 ## Implementations
