@@ -1,4 +1,9 @@
-Welcome to the kinnara-zenziva-net wiki!
+# Welcome to the kinnara-zenziva-net wiki!
+
+## Descriptions
+Java code helper to send SMS and Whatsapp messages using [Zenziva](https://zenziva.id).
+
+## Implementations
 
 ### Get Balance Check
 Implementation of https://console.zenziva.net/dashboard/api/#cek-kredit
