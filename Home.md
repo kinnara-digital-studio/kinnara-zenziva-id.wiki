@@ -73,3 +73,6 @@ try {
 - Implement Regular Whatsapp API
 - Implement check balance API
 
+## Todo
+- Implement Masked SMS API
+- Implement Official Whatsapp API
