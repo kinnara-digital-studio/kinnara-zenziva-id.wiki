@@ -66,3 +66,10 @@ try {
     throw new RuntimeException(e);
 }
 ```
+
+## Version History
+1.0.0
+- Implement Regular SMS API
+- Implement Regular Whatsapp API
+- Implement check balance API
+
