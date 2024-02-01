@@ -7,6 +7,18 @@ Java code helper to send SMS and Whatsapp messages using [Zenziva](https://zenzi
 
 ## Implementations
 
+Edit `pom.xml`, add dependency into your maven project
+
+```xml
+</dependencies>
+    <dependency>
+        <groupId>com.kinnarastudio</groupId>
+        <artifactId>kinnara-zenziva-net</artifactId>
+        <version>1.0.0</version>
+    </dependency>
+</dependencies>
+```
+
 ### Get Balance Check
 Implementation of https://console.zenziva.net/dashboard/api/#cek-kredit
 
