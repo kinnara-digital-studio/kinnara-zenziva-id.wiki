@@ -1,4 +1,4 @@
-# Welcome to the kinnara-zenziva-net wiki!
+# Welcome to the kinnara-zenziva-id wiki!
 
 ## Descriptions
 API Connection helper for https://zenziva.id.
